@@ -1,0 +1,13 @@
+SECRET_KEY=your-django-secret-key
+DEBUG=True
+
+DJANGO_SETTINGS_MODULE=config.settings.local
+
+DB_NAME=pulsenotify
+DB_USER=postgres
+DB_PASSWORD=your-postgresql-password
+DB_HOST=localhost
+DB_PORT=xxxx
+
+CELERY_BROKER_URL=redis://localhost:6379/0
+CELERY_RESULT_BACKEND=redis://localhost:6379/0
